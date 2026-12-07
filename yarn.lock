@@ -1293,8 +1293,8 @@ cross-spawn@^6.0.3:
     which "^1.2.9"
 
 cross-spawn@^7.0.5:
-  version "7.1.0"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.0.tgz#b19da74cccf572e2fdba839bf02b72c895dc2074"
+  version "7.1.1"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.1.tgz#8be22fc31701a24c57d5a0f624cfce8503bac5af"
   dependencies:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
